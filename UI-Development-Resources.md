@@ -12,4 +12,6 @@ Axios calls should be encapsulated in their own functions, and should return the
 https://github.com/mzabriskie/axios
 
 ### React-Bootstrap
+Fantastic for bringing stylish components to life with minimal clutter. Marries React with Bootstrap, functioning as a phenomenal component library if nothing else.
+
 https://react-bootstrap.github.io/components.html
