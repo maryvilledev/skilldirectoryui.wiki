@@ -5,4 +5,4 @@ Some commandments of React:
 1. Thou shalt move state up wherever possible.
 1. Thou shalt aggregate instead of inherit.
 1. Thou shalt maximize component reusability.
-1. Thou shalt `bind` when passing callbacks as props.
+1. Thou shalt `bind` in the parent constructor when passing callbacks as props.
